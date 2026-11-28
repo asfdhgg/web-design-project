@@ -1,10 +1,10 @@
-
-//prices list
-
+// total
 let total = parseFloat("0");
 
+// cart
 let cart="";
 
+//price list
 let price1= parseFloat("350.00");
 let price2= parseFloat("350.00");
 let price3= parseFloat("");
@@ -12,8 +12,9 @@ let price4= parseFloat("");
 let price5= parseFloat("");
 let price6= parseFloat("");
 
-
+//check out function
 function checkOut(items){
+	//setting all items as vars
 	let item1 = document.getElementById('product1');
 	let item2 = document.getElementById('product2');
 	let item3 = document.getElementById('product3');
@@ -21,18 +22,23 @@ function checkOut(items){
 	let item5 = document.getElementById('product5');
 	let item6 = document.getElementById('product6');
 
-	console.log(item1);
+   // was test code
+	//console.log(item1);
 
-
+// checks if item 1 was pressed
 	if(items== item1.id){
+		//debug log
 		console.log("product1")
+		//sets name of the product
 		let name1="Spring Power bUrO";
+		//then this adds it to cart with name
 		cart += name1;
+		// adds price to total
 		total+= price1;
 
 	
 	}
-
+     // rest is same as above!
 	else if(items== item2.id){
 		console.log("product2")
 		let name2="Spring Power bUrO";
@@ -71,31 +77,37 @@ function checkOut(items){
 		total+=price6;
 
 	}
-
-
+   
+    // changes the html to display whats in your cart
      document.getElementById('cart').innerText= cart;
-
+     // changes the html to display your total
 	document.getElementById('total').innerText = total;
 
 }
 
 
 function purchase(){
-
+	//purchase forum declaring all vars here
 	const name = document.getElementById("nam").value.trim();
 	const card = document.getElementById("cardNum").value;
 	const date = document.getElementById("dat").value;
 	const cvv= document.getElementById("ccv").value;
 
+	// its default true so theres no errors i use if statements to check if its vaild or not
 	let vaild  = true;
+   // error text example
 	let error = "";
-
+   // checks if name is blank and length
 	if(name=== ""|| name.length < 2){
+		//sets vaild as false
 		vaild = false;
+		//sets the error
 		error="name is invaild";
+		//then displays the error
 		document.getElementById("checkoutError").innerText=error;
 		return false;
 	}
+	//same as above checks if blank and also checks if the number is exactally 16 numberts
 	else if (card=== "" || card.length !== 16){
 		vaild = false;
 		error="card number must be 16 digits";
@@ -110,6 +122,7 @@ function purchase(){
 		document.getElementById("checkoutError").innerText=error;
 		return false;
 	}
+	//checks if blank and checks if the cvv is exactally 3 numbers :D
 	else if(cvv===""||cvv.length!==3){
 		vaild = false;
 		error ="no cvv"
@@ -117,11 +130,13 @@ function purchase(){
 		return false;
 	}
 
-
+	// using alert function to display there card details
 	alert("are your card details right "+ "name= "+ name+"  card number= "+card + " expire date= "+date+" cvv= "+cvv);
-
+   // then just another alert to allow them to press confirm
 	alert("Press confirm to buy" + cart +"total= €"+total);
+	//then sucessful alert
 	alert("purchase sucessful");
+	//returns true to vaild!
 	return true;
 }
 
