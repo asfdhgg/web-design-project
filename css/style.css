@@ -34,8 +34,42 @@
 	background-color: #ffffff;
 
 }
-	
-
+.section-1{
+	display: flex;
+	gap: 20px;
+}
+h2{
+	text-align: center;
+}
+.sec1img{
+	height: 200px;
+	width: 300px;
+	border-radius: 8px;
+}
+.section-2{
+	display: flex;
+	gap: 20px;
+}
+.sec2img{
+	height: 200px;
+	width: 200px;
+	border-radius: 8px;
+}
+h4{
+	text-align: center;
+}
+.section-3{
+	display: flex;
+	gap: 20px;
+}
+.sec3img{
+	height: 200px;
+	width: 200px;
+	border-radius: 8px;
+}
+.rightImage{
+	border-radius: 8px;
+}	
 /* About Page */
 
 .about-page {
