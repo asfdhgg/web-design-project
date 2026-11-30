@@ -579,5 +579,21 @@ footer p {
     font-weight: bold;
     margin-top: 10px;
     text-align: center;
+} 
+
+
+
+.nav-link:hover{
+    background-color: grey !important; /* overwrites bootstraps colour */
 }
+
+.nav-link.active{
+    background-color: #f1f7fa !important; /* overwrites bootstraps colour */
+}
+
+.options{
+    color: black;
+}
+
+
 
