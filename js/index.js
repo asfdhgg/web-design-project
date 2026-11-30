@@ -121,6 +121,7 @@ function nightMode(){
     document.getElementById("ss").style.color="black";
     document.getElementById("ma").style.backgroundColor="white";
 
+
   }
 }
 
