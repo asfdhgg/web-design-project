@@ -7,6 +7,7 @@
 	align-items: center; 
 	justify-content: center;
 	gap: 20px;
+    background-color: white;
     margin-bottom:20px;
 }
 .container{
@@ -457,6 +458,8 @@ footer p {
    font-size: 14px;
    margin-bottom: 10px;
    border:none;
+   background-color: white;
+   color: black;
 }
 
 
@@ -579,3 +582,18 @@ footer p {
 }
 
 
+.nav-link{
+    color: black;
+}
+
+.nav-link:hover{
+    background-color: grey;
+}
+
+.nav-link.active{
+    background-color: #f1f7fa !important; /* makes it important */
+}
+
+.options{
+    color: black;
+}
