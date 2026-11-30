@@ -1,3 +1,5 @@
+
+// made by ben
 function navFunction(page){
   //sets page for products to 1 so it displays product 1 and 2 :D
     let currentPage=1;
@@ -49,7 +51,7 @@ function hideStuff(d1,d2){
   //console.log("test");
 
 }
-
+console.log("made by ben");
 // to display purchase forum
 function purchForm(forumm){
   //makes forum visible 
