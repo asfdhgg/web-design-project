@@ -7,7 +7,7 @@
 	align-items: center; 
 	justify-content: center;
 	gap: 20px;
-    background-color: white;
+    background-color: white important!; /* overwrites bootstraps colour */
     margin-bottom:20px;
 }
 .container{
@@ -583,15 +583,15 @@ footer p {
 
 
 .nav-link{
-    color: black;
+    color: black !important; /* overwrites bootstraps colour */
 }
 
 .nav-link:hover{
-    background-color: grey;
+    background-color: grey !important; /* overwrites bootstraps colour */
 }
 
 .nav-link.active{
-    background-color: #f1f7fa !important;
+    background-color: #f1f7fa !important; /* overwrites bootstraps colour */
 }
 
 .options{
