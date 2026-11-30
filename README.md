@@ -1,4 +1,4 @@
-web designo-project
+web design-project
 
 
 live version : https://asfdhgg.github.io/web-design-project/
