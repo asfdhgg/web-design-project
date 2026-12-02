@@ -518,11 +518,6 @@ footer p {
 }
 
 
-.checkoutForum{
-    display:flex;
-    padding: 20px;
-    margin-top: 15px;
-}
 
 .pur{
     display: block;
@@ -540,7 +535,7 @@ footer p {
     padding: 25px;
     border-radius: 12px;
     max-width: 400px;
-    margin: 20px auto;
+    margin: 5px;;
 }
 
 .checkoutForum label{
@@ -558,6 +553,8 @@ footer p {
     border-radius: 6px;
     font-size:15px;
     outline: none;
+    background-color: white;
+    color: black;
 }
 
 .confirm{
@@ -629,4 +626,11 @@ footer p {
     padding: 0;
     text-align: center;
     color: bold;
+}
+
+.cart h2{
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 25px;
 }

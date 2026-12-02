@@ -75,6 +75,10 @@ function nightMode(){
     document.body.style.backgroundColor="black";
     document.body.style.color="white";
 
+
+    document.getElementById("forumm").style.backgroundColor="black";
+    document.getElementById("forumm").style.color="white";
+
     document.getElementById("navv").style.backgroundColor="black";
     document.getElementById("side").style.backgroundColor="black";
     document.getElementById("car").style.backgroundColor="black";
@@ -116,12 +120,16 @@ function nightMode(){
       }
     }
 
+    
+
     document.getElementById("navv").style.backgroundColor="white";
     document.getElementById("side").style.backgroundColor="#f4f4f6";
     document.getElementById("car").style.backgroundColor="#f4f4f6";
     document.getElementById("im").style.backgroundColor="#f4f4f6";
     document.getElementById("ss").style.color="black";
     document.getElementById("ma").style.backgroundColor="#f4f4f6";
+    document.getElementById("forumm").style.backgroundColor="white";
+    document.getElementById("forumm").style.color="black";
 
 
   }
