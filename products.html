@@ -9,7 +9,7 @@
 		<link rel="stylesheet" href="css/style.css">
 		<!-- java script-->
 		<script src="js/index.js" defer></script>
-		<script src="js/checkOut.js"></script>
+		<script src="js/checkOut.js" defer></script>
 		<!-- bootstrap-->
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
 	</head>
@@ -191,24 +191,36 @@
              <!--payment forum-->
 			<button id="temp" class="pur" onclick="purchForm('forumm')">Check Out</button>
 			<div id="forumm" class="checkoutForum" style="display: none;">
-				<forum>
+				<forum">
 					<label>Name on card</label>
 					<input id="nam" type="text" placeholder="Enter your name"></input>
+					<span class="error">
+						<p id="nameError" style="color:red;"></p>
+					</span>
 					<label>Enter card number:</label>
-					<input id="cardNum" type="number" placeholder="card number"></input>
+					<input id="cardNum" type="number" placeholder="card number"required></input>
+					<span class="error">
+						<p id="cardError" style="color:red;"></p>
+					</span>
 					<label>Expire date</label>
-					<input id="dat" type="text" placeholder="enter your card"></input>
+					<input id="dat" type="text" placeholder="enter your card"required></input>
+					<span class="error">
+						<p id="dateError" style="color:red;"></p>
+					</span>
 					<label>Ccv</label>
-					<input id="ccv" type="text" placeholder="enter your ccv"></input>
+					<input id="ccv" type="text" placeholder="enter your ccv"required></input>
+					<span class="error">
+						<p id="cvvError" style="color:red;"></p>
+					</span>
 				</forum>
-				<button class="confirm" onclick="purchase()"> confirm purchase</button>
+				<button class="confirm" onclick="purchase()">confirm purchase</button>
 				<button id="clear" class="clear"style="display: none;"onclick="clearCart('')">Clear cart</button>
 				<!--payment forum error-->
-				<samp class="error">
+			<!--	<samp class="error">
 					<p id="checkoutError" style="color:red;"></p>
 				</samp>
 
-
+						-->
 
 			</div>
 		</div>
