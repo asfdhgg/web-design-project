@@ -196,6 +196,21 @@ h4{
 	border-radius: 5px;
 }
 
+.purchase:hover{
+    background-color: darkgreen;
+}
+
+.purchase button{
+    background-color: green;
+	margin-top: 10px;
+	width: 30%;
+	padding: 10px;
+	color:black;
+	border: none;
+	border-radius: 5px;
+}
+
+
 .specss{
 	margin-top: 10px;
 	width: 30%;
@@ -205,7 +220,6 @@ h4{
 	border-radius: 5px;
 	background-color:red;
 }
-
 
 
 .grid{
@@ -227,6 +241,8 @@ h4{
 	padding: 10px 15px;
 	border: none;
 	border-radius: 5px;
+    background-color: #f1f7fa;
+    color: black;
 }
 
 .search h1{
@@ -397,8 +413,8 @@ header {
 
 /* Footer */
 footer {
+    margin-top: 30px;
     background-color: #f1f7fa;
-    color: #29022e;
     text-align: center;
     padding: 15px;
 }
@@ -515,6 +531,7 @@ footer p {
     border: none;
     background-color: green;
     text-align: center;
+    color: black;
 
 }
 
@@ -552,6 +569,7 @@ footer p {
     border-radius: 6px;
     font-size: 15px;
     background-color: green;
+    color: black;
 }
 
 
@@ -565,6 +583,7 @@ footer p {
     border-radius: 6px;
     font-size: 15px;
     background-color: red;
+    color: black;
 }
 
 .confirm:hover{
@@ -597,3 +616,17 @@ footer p {
 
 
 
+.figtree-font{
+  font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+
+.items-cart p{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: bold;
+}

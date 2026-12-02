@@ -105,7 +105,7 @@ function nightMode(){
 
      //same for loop above in the dark mode part
      for(let i =1; i <=6; i++){
-      document.getElementById("product"+ i).style.backgroundColor="white";
+      document.getElementById("product"+ i).style.backgroundColor="#f4f4f6";
       document.getElementById("product"+i).style.color="black";
     }
 
@@ -117,11 +117,11 @@ function nightMode(){
     }
 
     document.getElementById("navv").style.backgroundColor="white";
-    document.getElementById("side").style.backgroundColor="white";
-    document.getElementById("car").style.backgroundColor="white";
-    document.getElementById("im").style.backgroundColor="white";
+    document.getElementById("side").style.backgroundColor="#f4f4f6";
+    document.getElementById("car").style.backgroundColor="#f4f4f6";
+    document.getElementById("im").style.backgroundColor="#f4f4f6";
     document.getElementById("ss").style.color="black";
-    document.getElementById("ma").style.backgroundColor="white";
+    document.getElementById("ma").style.backgroundColor="#f4f4f6";
 
 
   }
