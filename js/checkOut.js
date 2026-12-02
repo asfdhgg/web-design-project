@@ -1,6 +1,8 @@
 // total
 let total = parseFloat("0");
 
+
+
 // cart
 let cart="";
 
@@ -146,7 +148,10 @@ function purchase(){
 	alert("Press confirm to buy" + cart +"total= €"+total);
 	//then sucessful alert
 	alert("purchase sucessful");
+	purchaseC();
 	return true;
+	
+
 }
 
 

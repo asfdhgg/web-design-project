@@ -153,3 +153,18 @@ function clearCart(){
   alert("cleared cart");
 
 }
+
+function purchaseC(){
+  //sets the cart var to blank same with total
+  cart="";
+  total=0;
+ //changes html text to none
+  document.getElementById("cart").innerText="none";
+  //changes the price to 0.00
+  document.getElementById("total").innerText="0.00";
+  // hides checkout forum
+  document.getElementById("forumm").style.display="none";
+  //hides conf purchase button 
+  document.getElementById("temp").style.display="block";
+
+}
