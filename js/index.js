@@ -168,3 +168,34 @@ function purchaseC(){
   document.getElementById("temp").style.display="block";
 
 }
+// Home page JS section by Berhan
+
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('carboyCalc');
+
+    if (form) {
+        form.addEventListener('submit', function(event) {
+            // 1. Stop the page from reloading
+            event.preventDefault();
+
+            // 2. Get values from the input fields
+            const weeklyUsage = parseFloat(document.getElementById('weeklyUsage').value) || 0;
+            const costPerJug = parseFloat(document.getElementById('carboyCost').value) || 0;
+
+            // 3. Calculate monthly consumption (using 4 weeks per month)
+            const weeksPerMonth = 4;
+            const monthlyJugs = weeklyUsage * weeksPerMonth;
+            const totalCost = monthlyJugs * costPerJug;
+
+            // 4. Format the cost as Euros
+            const euroFormatter = new Intl.NumberFormat('en-IE', {
+                style: 'currency',
+                currency: 'EUR'
+            });
+
+            // 5. Display the result in the existing resultDisplay div
+            document.getElementById('resultDisplay').textContent = 
+                `Estimated Monthly Consumption: ${monthlyJugs.toFixed(1)} jugs | Total Cost: ${euroFormatter.format(totalCost)}`;
+        });
+    }
+});
