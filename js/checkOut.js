@@ -9,8 +9,8 @@ let cart="";
 //price list
 let price1= parseFloat("350.00");
 let price2= parseFloat("350.00");
-let price3= parseFloat("");
-let price4= parseFloat("");
+let price3= parseFloat("500.00");
+let price4= parseFloat("500.00");
 let price5= parseFloat("");
 let price6= parseFloat("");
 

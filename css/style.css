@@ -816,3 +816,43 @@ footer p {
     margin-bottom: 10px;
     font-size: 25px;
 }
+
+
+/*old base for product page edited by ben!*/
+
+.navbar1{
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    gap: 20px;
+    background-color: white;  /* overwrites bootstraps colour */
+    margin-bottom: 20px;
+}
+
+.container1{
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.sidebar1{
+    flex: 2;
+    padding: 16px;
+    background: #f4f4f6;
+}
+
+.main1{
+    flex: 8;
+    padding: 16px;
+    background: #f4f4f6;
+}
+
+.images1{
+    flex: 2;
+    padding: 16px;
+    background: #f4f4f6; 
+}
+
+.price{
+    color:black;
+}

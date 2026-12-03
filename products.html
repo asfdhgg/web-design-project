@@ -27,7 +27,7 @@
 
 			</div>
 		<!-- bootstrap navbar -->
-		<div class="navbar" id="navv">
+		<div class="navbar1" id="navv">
 			<ul class="nav figtree-font">
 			  <li class="nav-item">
 				<a class="nav-link" href="index.html">Home</a>
@@ -44,8 +44,8 @@
 		</ul>
 		</div>
 		<!--- main section --->
-		<div class="container">
-		<div class="sidebar" id="side">
+		<div class="container1">
+		<div class="sidebar1" id="side">
 			<!--searchbar-->
 			<div class="search figtree-font">
 				<h1 id="ss">Search Bar</h1>
@@ -58,7 +58,7 @@
 		
 		</div>
 		<!--main-->
-		<div class="main" id="ma">
+		<div class="main1" id="ma">
 			<h1>Products</h1>
 			<!-- product cards-->
 			 <div class="grid">
@@ -90,7 +90,7 @@
 					<p>6 stages. Under-counter. With pump
 					capacity: 12 liters/hour
 					</p>
-			    <p class="price" id="price2">€250.00</p>
+			    <p class="price" id="price2">€350.00</p>
 				<button class="purchase figtree-font" onclick="checkOut('product2')">Purchase</button>
 				<button class="specss figtree-font" onclick="displayInfo('info2');">information</button>
 				<div id="info2" class="specss figtree-font" style="display:none;">
@@ -106,9 +106,11 @@
 			<div class="products" id="product3" style="display:none;">
 				<div class="info">
 					<img class="products-img" src="images/product5.webp" alt="product3">
-					<h1>product3</h1>
-					<p>product3</p>
-					<p class="price" id="price3">€350.00</p>
+					<h1>spring power pump</h1>
+					<p>7 stages under-counter. With pump
+					capacity: 12 liters/hour
+					</p>
+					<p class="price" id="price3">€500.00</p>
 					<button class="purchase figtree-font" onclick="purchase('product3')">Purchase</button>
 					<button class="specss figtree-font" onclick="displayInfo('info3');">information</button>
 				<div id="info3" class="specss figtree-font" style="display:none;">
@@ -124,9 +126,9 @@
 			<div class="products" id="product4" style="display:none;">
 				<div class="info">
 					<img class="products-img" src="images/product4.webp" alt="product4">
-					<h1>product4</h1>
-					<p>product4</p>
-					<p class="price" id="price4">€0.00</p>
+					<h1>spring power pump</h1>
+					<p>8 stages under counter. with pump capacity: 12 liters/hour</p>
+					<p class="price" id="price4">€500.00</p>
 					<button class="purchase figtree-font" onclick="purchase('product4')">Purchase</button>
 					<button class="specss figtree-font" onclick="displayInfo('info4');">information</button>
 				<div id="info4" class="specss figtree-font" style="display:none;">
@@ -139,6 +141,7 @@
 				</div>
 			</div>
 
+			
 			<div class="products" id="product5" style="display:none;">
 				<div class="info">
 					<img class="products-img" src="images/product5.webp" alt="product5">
@@ -160,7 +163,7 @@
 			<div class="products" id="product6" style="display:none;">
 				<div class="info">
 					<img class="products-img" src="images/product6.webp" alt="product6">
-					<h1>product6</h1>
+					<h1>spring power pump</h1>
 					<p>product6</p>
 					<p class="price" id="price6">€0.00</p>
 					<button class="purchase figtree-font" onclick="purchase('product5')">Purchase</button>
@@ -174,6 +177,7 @@
 				</div>
 				</div>
 			</div>
+	
 
 
 
@@ -185,11 +189,11 @@
 			</div>
 		</div>
 		<!--cart system-->
-		<div class="images" id="im">
+		<div class="images1" id="im">
 			<div class="cart" id="car">
 				<h2>Cart</h2>
-					<h2 class="items-cart">items in cart: <span id="cart">none<h2>
-				<h2> total= €<span id="total">0.00</span></h2>
+					<h2 class="items-cart">items in cart: <span id="cart"></span>none<h2>
+				<h2>total= €<span id="total">0.00</span></h2>
 			</div>
              <!--payment forum-->
 			<button id="temp" class="pur figtree-font" onclick="purchForm('forumm')">Check Out</button>
