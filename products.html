@@ -198,14 +198,14 @@
 				<form>
 					<label>Name on card</label>
 					<input id="nam" type="text" placeholder="Enter your name">
-					<span class="error figtree-font">
+					<div class="error figtree-font">
 						<p id="nameError" style="color:red;"></p>
-					</span>
+					</div>
 					<label>Enter card number:</label>
 					<input id="cardNum" type="number" placeholder="card number" required>
-					<span class="error figtree-font">
+					<div class="error figtree-font">
 						<p id="cardError" style="color:red;"></p>
-					</span>
+					</div>
 					<label>Expire date</label>
 					<select id="dats">
 						<option value="">choose a date</option>
@@ -214,14 +214,15 @@
 						<option value="date">1/29</option>
 						<option value="date">1/30</option>
 					</select>
-					<span class="error figtree-font">
+					<div class="error figtree-font">
 						<p id="dateError" style="color:red;"></p>
-					</span>
+					</div>
 					<label>Ccv</label>
-					<input id="ccv" type="text" placeholder="enter your ccv" required></input>
-					<span class="error figtree-font">
+					<input id="ccv" type="text" placeholder="enter your ccv" required>
+					 <div class="error figtree-font">
 						<p id="cvvError" style="color:red;"></p>
-					</span>
+					</div>
+					
 				</form>
 				<button class="confirm figtree-font" onclick="purchase()">confirm purchase</button>
 				<button id="clear" class="clear figtree-font" style=" display: none; " onclick="clearCart('')">Clear cart</button>
