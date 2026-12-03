@@ -93,7 +93,7 @@ function purchase(){
 	//purchase forum declaring all vars here
 	const name = document.getElementById("nam").value.trim();
 	const card = document.getElementById("cardNum").value;
-	const date = document.getElementById("dat").value;
+	const date = document.getElementById("dats").value;
 	const cvv= document.getElementById("ccv").value;
 
 	let error = "";
@@ -126,7 +126,7 @@ function purchase(){
 	
 	}
 
-	if(date==="" || date.length >5){
+	if(date===""){
 		error="no date";
 		dateError.innerText=error;
 		vaild=false;
