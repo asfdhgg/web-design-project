@@ -1,14 +1,16 @@
 // total
 let total = parseFloat("0");
 
+
+
 // cart
 let cart="";
 
 //price list
 let price1= parseFloat("350.00");
 let price2= parseFloat("350.00");
-let price3= parseFloat("");
-let price4= parseFloat("");
+let price3= parseFloat("500.00");
+let price4= parseFloat("500.00");
 let price5= parseFloat("");
 let price6= parseFloat("");
 
@@ -87,46 +89,56 @@ function checkOut(items){
 
 
 function purchase(){
+	console.log("test");
 	//purchase forum declaring all vars here
 	const name = document.getElementById("nam").value.trim();
 	const card = document.getElementById("cardNum").value;
-	const date = document.getElementById("dat").value;
+	const date = document.getElementById("dats").value;
 	const cvv= document.getElementById("ccv").value;
 
-	// its default true so theres no errors i use if statements to check if its vaild or not
-	let vaild  = true;
-   // error text example
 	let error = "";
+	let vaild  = true;
+
+	//declaring all the error vars
+	const nameError= document.getElementById("nameError");
+	const cardError=document.getElementById("cardError");
+	const dateError=document.getElementById("dateError");
+	const cvvError=document.getElementById("cvvError");
+
+
+	nameError.innerText="";
+	cardError.innerText="";
+	dateError.innerText="";
+	cvvError.innerText="";
+
    // checks if name is blank and length
 	if(name=== ""|| name.length < 2){
-		//sets vaild as false
-		vaild = false;
-		//sets the error
 		error="name is invaild";
 		//then displays the error
-		document.getElementById("checkoutError").innerText=error;
-		return false;
+		nameError.innerText=error;
+		vaild=false;
 	}
 	//same as above checks if blank and also checks if the number is exactally 16 numberts
-	else if (card=== "" || card.length !== 16){
-		vaild = false;
+	if (card=== ""|| card.length !==16){
 		error="card number must be 16 digits";
-		document.getElementById("checkoutError").innerText=error;
-		return false;
+		cardError.innerText=error;
+		vaild=false;
 	
 	}
 
-	else if(date===""){
-		vaild=false;
+	if(date===""){
 		error="no date";
-		document.getElementById("checkoutError").innerText=error;
-		return false;
+		dateError.innerText=error;
+		vaild=false;
 	}
 	//checks if blank and checks if the cvv is exactally 3 numbers :D
-	else if(cvv===""||cvv.length!==3){
-		vaild = false;
-		error ="no cvv"
-		document.getElementById("checkoutError").innerText=error;
+	if(cvv===""|| cvv.length!== 3){
+		error ="no cvv or cvv is not 3 numbers";
+		cvvError.innerText=error
+		vaild=false;
+	}
+
+	if(!vaild){
 		return false;
 	}
 
@@ -136,8 +148,10 @@ function purchase(){
 	alert("Press confirm to buy" + cart +"total= €"+total);
 	//then sucessful alert
 	alert("purchase sucessful");
-	//returns true to vaild!
+	purchaseC();
 	return true;
+	
+
 }
 
 

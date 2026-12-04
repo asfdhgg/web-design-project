@@ -7,16 +7,21 @@
 	<!-- Bootstrap code -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
 	<link rel="stylesheet" href="css/style.css">
-	<script src="home.js"></script>
+	<script src="js/index.js"></script>
+	<!-- Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto&display=swap" rel="stylesheet">
   </head>
-  <body>
+  <body class="indexBody">
 	<div class="logo">
 		<img src="images/logo.webp" alt="logo">
 	</div>
+	<!-- nav section -->
 	<div class="navbar">
 		<ul class="nav">
 			  <li class="nav-item">
-				<a class="nav-link active" aria-current="page" href="index.html">Home</a>
+				<a class="nav-link active" aria-current="page" href="index.html">Home</a> <!-- highlighting selected page -->
 			  </li>
 			  <li class="nav-item">
 				<a class="nav-link" href="products.html">Products</a>
@@ -30,35 +35,78 @@
 		</ul>
 	</div>
 	<div class="container">
-	<div class="sidebar">
-		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-	</div>
+		<div class="sidebar">
+			<span class="ad-badge">LIMITED OFFER</span>
+			  <h2>Stop Buying Heavy Jugs!</h2>
+			  <p>Pure, mineral-balanced drinking water straight from your kitchen tap 24/7.</p>
+
+			  <ul class="ad-benefits">
+				<li>✔ 99.9% Contaminant Removal</li>
+				<li>✔ Free Installation & Checkup</li>
+				<li>✔ 24/7 Technical Support</li>
+			  </ul>
+
+			  <div class="ad-highlight">
+				Save up to <strong>70%</strong> yearly on water costs
+			  </div>
+
+			  <a href="#carboyCalc" class="ad-btn">Calculate Your Savings</a> <!-- directing user to the calculation area -->
+		</div>
 	<div class="main">
 		
-		<h2>Why Spring Power?</h2>
+		<h1>Why Spring Power?</h1>
 			<div class="section-1">	
 				<img class="sec1img" src="images/water1.png" alt="Water">
 				<p>It is always ready for you to use healthy and fresh water to meet your drinking or other needs. Because the system delivers water to you by passing it through the final carbon and mineral supplement cartridge at the very moment it is needed.
 				No other method except Spring Power Water Purification Systems can deliver water to the user at this quality.</p>	
 			</div>
-		<h4>Drinking water is isolated from external factors</h4>
+		<h2>Drinking water is isolated from external factors</h2>
 			<div class="section-2">
-			<img class="sec2img" src="images/water2.jpg" alt="tap water">
+				<img class="sec2img" src="images/water2.jpg" alt="tap water">
 				<p>Because Spring Power Water Purification Systems operate in a completely closed loop, you use water produced genuinely untouched by human hands. You are freed from the impact or worry of sunlight, dust, and other open-system factors that cause bacterial growth.</p>
 			</div>
-		<h4>No more carrying or having heavy carboy jugs delivered</h4>
+		<h2>No more carrying or having heavy carboy jugs delivered</h2>
 			<div class="section-3">
 				<img class="sec3img" src="images/carboy.png" alt="carboy">
 				<p>You are rid of troubles such as carboy tracking, order tracking, and hauling jugs. In addition, you avoid paying extra money for underground water sources that already belong to all of us. You can reach our technical service whenever you wish and have your problem solved in the shortest time possible. Furthermore, for issues that cannot be resolved on-site, our service prevents any inconvenience by temporarily installing a replacement unit.</p>
 			</div>
-		<h4>Consume tap water with confidence</h4>
-			<p>Although tap water is reported as drinkable, no one can guarantee the cleanliness of distribution pipes or the interior plumbing of apartment buildings and homes.
-			   With our Spring Power Water Purification System, you do not need to worry about this.</p>
+			
+		<h2>Consume tap water with confidence</h2>
+			<div class="section-4">
+				<p>Although tap water is reported as drinkable, no one can guarantee the cleanliness of distribution pipes or the interior plumbing of apartment buildings and homes.
+				   With our Spring Power Water Purification System, you do not need to worry about this.</p>
+			</div>
+		<h2>Carboy Jug Cost Calculation</h2>	
+			<div class="section-5">
+				<p>Let's calculate how much money we spend in one month on carboy jugs.<p>
+			</div>
+			<div class="calc"> <!-- calculation form (connected to the JS code) -->
+				<form id="carboyCalc">
+					<label for="weeklyUsage"> Weekly usage of carboy jugs</label>
+					<input type="number" id="weeklyUsage" min="0" required>
+					
+					<label for="carboyCost"> Average cost of a single carboy jug</label>
+					<div class="currency-wrapper">
+						<span class="currency-symbol">€</span>
+						<input type="number" id="carboyCost" min="0" step="0.1" required>
+					</div>
+					
+					<button type="submit"> Calculate monthly consumption</button>
+				</form>
+				<div id="resultDisplay"></div>
+			</div>
+			<div class="section-6">
+				<h4>You start saving within just two months</h4>
+				<p>With our products average median cost being around 300 euros, an average family of four starts saving money just at the end of 2 months mark.</p>
+			</div>
 	</div>
 	<div class="images">
 		<img class="rightImage" src="images/water3.jpg" alt="image">
 	</div>
 	</div>
+	<footer>
+        <p>© 2026 Ben Berhan Jacqueline Ahnaf</p>
+    </footer>
 		<!-- JS Code -->
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
   </body>
