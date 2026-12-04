@@ -25,28 +25,24 @@
 p{
 	font-family: "Arimo", sans-serif;
 }
-h4{
+h3{
 	font-family: "Montserrat", sans-serif;
-}
-}
-.logo{
-	margin: 10px;
 }
 .navbar{
 	display: flex;
     align-items: center; 
     justify-content: center;
     gap: 20px;
-    background: linear-gradient(160deg, #1b4f72 0%, #2874a6 100%);
+    background: linear-gradient(160deg, #1b4f72 0%, #2874a6 100%); /* color fading on the boxes downwards angle navy blue to light blue */
     padding: 12px 20px;
     margin-bottom: 25px;
     width: 100%;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* adding depth to the boxes horizontal vertical and blur */
 	font-family: "Roboto", sans-serif;
 }
 .navbar .nav-link {
     color: #e8f4f8 !important;
-    font-weight: 600;
+    font-weight: 600; /* for bolder text */
 }
 
 .navbar .nav-link:hover {
@@ -89,11 +85,11 @@ h4{
     align-self: center;
 }
 
-.sidebar h3 {
+.sidebar h2 {
     margin: 4px 0 0;
     font-size: 20px;
     font-weight: bold;
-    line-height: 1.3;
+    line-height: 1.3; /* vertical spacing of texts */
     color: #ffffff;
 }
 
@@ -105,7 +101,7 @@ h4{
 }
 
 .ad-benefits {
-    list-style: none;
+    list-style: none; /* removing bullet points */
     padding: 0;
     margin: 4px 0;
     text-align: left;
@@ -130,7 +126,7 @@ h4{
     color: #ffffff;
 }
 
-.ad-cta-btn {
+.ad-btn {
     display: block;
     background-color: #ffffff;
     color: #1b4f72;
@@ -142,10 +138,9 @@ h4{
     margin-top: 4px;
 }
 
-.ad-cta-btn:hover {
+.ad-btn:hover {
     background-color: #eaf2f8;
     color: #154360;
-    transform: translateY(-1px);
 }
 .main{
 	flex: 6;
@@ -161,18 +156,13 @@ h4{
     background: linear-gradient(160deg, #1b4f72 0%, #2874a6 100%);
     border-radius: 8px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-}
-
-.indexBody{
-	background: linear-gradient(180deg, #B4E1EB 0%, #95BDD7 50%, #78A4CB 100%);
-   
 
 }
 .section-1{
 	display: flex;
 	gap: 20px;
 }
-h2{
+h1{
 	text-align: center;
 }
 .sec1img{
@@ -189,7 +179,7 @@ h2{
 	width: 200px;
 	border-radius: 8px;
 }
-h4{
+h3{
 	text-align: center;
 }
 .section-3{
@@ -246,13 +236,23 @@ h4{
     position: absolute;
     left: 10px;
     color: #555;
-    pointer-events: none;
+    pointer-events: none; /* makes the element click through */
 }
 .currency-wrapper input {
     padding-left: 25px !important;
 	width: 100%;
 }
-
+/* mobile */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+@media (min-width: 768px) {
+  .container {
+    flex-direction: row;
+  }
+}
 /* About Page */
 
 .about-page {
