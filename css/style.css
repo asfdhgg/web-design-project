@@ -856,3 +856,258 @@ footer p {
 .price{
     color:black;
 }
+
+/*Contact Page by Ahnaf*/
+/* Main page */
+.contact-page {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #252D35;
+    background-color: #F4F8FA;
+}
+
+/* Header and logo */
+.contact-page header {
+    padding: 15px 25px;
+    background-color: #F4F8FA;
+}
+
+.contact-page .logo {
+    display: block;
+    width: 280px;
+    max-width: 80%;
+    height: auto;
+}
+
+/* Navigation */
+.contact-page nav {
+    background-color: #ffffff;
+    border-top: 1px solid #DDF2F5;
+    border-bottom: 1px solid #DDF2F5;
+}
+
+.contact-page .navbar-nav {
+    gap: 20px;
+}
+
+.contact-page .navbar .nav-link {
+    color: #2466A5;
+    font-size: 17px;
+}
+
+.contact-page .navbar .nav-link:hover,
+.contact-page .navbar .nav-link.active {
+    color: #267F96;
+}
+
+/* Page heading */
+.contact-page .heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 95px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: #DDF2F5;
+    border-top: 4px solid #267F96;
+    border-bottom: 4px solid #267F96;
+    border-radius: 8px;
+}
+
+.contact-page .heading h1 {
+    margin: 0;
+    color: #267F96;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Contact boxes */
+.contact-page .box {
+    height: 100%;
+    min-height: 300px;
+    padding: 22px;
+    background-color: #ffffff;
+    border: 1px solid #c8dfe5;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(37, 45, 53, 0.06);
+}
+
+.contact-page .box h2 {
+    margin-bottom: 20px;
+    color: #267F96;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Email and phone */
+.contact-page .details {
+    padding: 10px 0;
+    border-bottom: 1px solid #DDF2F5;
+}
+
+.contact-page .details h3 {
+    margin: 0 0 5px;
+    color: #252D35;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.contact-page .details p {
+    margin: 0;
+}
+
+.contact-page .details a,
+.contact-page .map-link a {
+    color: #2466A5;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-page .details a:hover,
+.contact-page .map-link a:hover {
+    color: #267F96;
+    text-decoration: underline;
+}
+
+/* Enquiry form */
+.contact-page .form {
+    margin-top: 25px;
+}
+
+.contact-page .form h2 {
+    margin-bottom: 10px;
+}
+
+.contact-page .form p {
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.contact-page .input-group {
+    display: block;
+    margin-bottom: 15px;
+}
+
+.contact-page .input-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: #252D35;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.contact-page .input-group input,
+.contact-page .input-group textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bfd5dc;
+    border-radius: 5px;
+    background-color: #ffffff;
+    color: #252D35;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.contact-page .input-group input:focus,
+.contact-page .input-group textarea:focus {
+    outline: 2px solid rgba(38, 127, 150, 0.2);
+    border-color: #267F96;
+}
+
+.contact-page .input-group textarea {
+    resize: vertical;
+}
+
+.contact-page .error {
+    display: block;
+    margin-top: 5px;
+    color: #c62828;
+    font-size: 13px;
+}
+
+/* Send button */
+.contact-page .send-button {
+    padding: 10px 20px;
+    border: 0;
+    border-radius: 5px;
+    background-color: #2466A5;
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.contact-page .send-button:hover {
+    background-color: #267F96;
+}
+
+/* Address and map */
+.contact-page .address {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.contact-page .address strong {
+    color: #267F96;
+}
+
+.contact-page .map {
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+    border: 1px solid #bfd5dc;
+    border-radius: 7px;
+}
+
+.contact-page .map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.contact-page .map-link {
+    margin-top: 12px;
+}
+
+/* Footer */
+.contact-page footer {
+    padding: 17px;
+    background-color: #DDF2F5;
+    color: #267F96;
+    text-align: center;
+}
+
+.contact-page footer p {
+    margin: 0;
+    font-weight: bold;
+}
+
+/* Mobile layout */
+@media (max-width: 576px) {
+
+    .contact-page header {
+        padding: 12px 18px;
+    }
+
+    .contact-page .logo {
+        width: 220px;
+    }
+
+    .contact-page .navbar-nav {
+        gap: 0;
+    }
+
+    .contact-page .heading h1 {
+        font-size: 25px;
+    }
+
+    .contact-page .box {
+        min-height: auto;
+        padding: 18px;
+    }
+
+    .contact-page .map {
+        height: 220px;
+    }
+}
