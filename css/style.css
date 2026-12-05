@@ -722,13 +722,11 @@ img {
 /* Page heading */
 .contact-page .heading {
     display: flex;
-    align-items: center;
     justify-content: center;
-    min-height: 95px;
+    align-items: center;
     margin-top: 25px;
     margin-bottom: 25px;
     padding: 15px;
-    background-color: #DDF2F5;
 }
 
 .contact-page .heading h1 {
@@ -736,6 +734,7 @@ img {
     color: #267F96;
     font-size: 32px;
     font-weight: bold;
+    text-align: center;
 }
 
 /* Contact boxes */
@@ -756,7 +755,7 @@ img {
     font-weight: bold;
 }
 
-/* Email and phone */
+/* Email and phone details */
 .contact-page .details {
     padding: 10px 0;
     border-bottom: 1px solid #DDF2F5;
@@ -836,6 +835,7 @@ img {
     resize: vertical;
 }
 
+/* Error message */
 .contact-page .error {
     display: block;
     margin-top: 5px;
@@ -846,7 +846,7 @@ img {
 /* Send button */
 .contact-page .send-button {
     padding: 10px 20px;
-    border: 0;
+    border: none;
     border-radius: 5px;
     background-color: #2466A5;
     color: #ffffff;
@@ -879,7 +879,7 @@ img {
 .contact-page .map iframe {
     width: 100%;
     height: 100%;
-    border: 0;
+    border: none;
 }
 
 .contact-page .map-link {
