@@ -1,3 +1,4 @@
+//made by ben prodducts page checkout system
 // total
 let total = parseFloat("0");
 

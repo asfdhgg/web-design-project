@@ -1,10 +1,6 @@
-
-// made by ben
+// products page html made by ben
 function navFunction(page){
-  //sets page for products to 1 so it displays product 1 and 2 :D
-    let currentPage=1;
-
-    // i just changed it for the if statements so currentPages equals page...
+    // sets the current page brings down the current page into variable page 
     currentPage=page;
 
     if(page==1){

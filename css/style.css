@@ -243,11 +243,12 @@ h2{
 	width: 100%;
 }
 /* mobile */
-img {
+/**img {
   max-width: 100%;
   height: auto;
-  display: block;
-}
+  display: block; 
+} 
+  */
 @media (min-width: 768px) {
   .container {
     flex-direction: row;
@@ -321,6 +322,8 @@ img {
         height: 200px;
     }
 }
+
+/* products page by ben */
 .search{
 	padding: 5px;
 	border: none;
@@ -622,6 +625,7 @@ footer p {
 
 
 
+/*products page made by ben */
 .specss{
     background-color: grey;
     color: black;
@@ -850,7 +854,7 @@ footer p {
 .images1{
     flex: 2;
     padding: 16px;
-    background: #f4f4f6; 
+    background: #f4f4f6;
 }
 
 .price{

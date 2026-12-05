@@ -33,7 +33,7 @@
 				<a class="nav-link" href="index.html">Home</a>
 			  </li>
 			  <li class="nav-item">
-				<a class="nav-link active" aria-current="page" href="products.html">Products</a>
+				<a class="nav-link active" aria-current="page" href="products.html">Products</a> <!--current page hightlighted-->
 			  </li>
 			  <li class="nav-item">
 				<a class="nav-link" href="about.html">About</a>
@@ -47,7 +47,7 @@
 		<div class="container1">
 		<div class="sidebar1" id="side">
 			<!--searchbar-->
-			<div class="search figtree-font">
+			<div class="search figtree-font"> <!--searchbar not working tho-->
 				<h1 id="ss">Search Bar</h1>
 				<input type="text" id="searchbar" placeholder="search for products">
 				<select class="options">
@@ -180,7 +180,7 @@
 	
             <!--page nav-->
 			<div class="pageNav figtree-font" >
-				<button onclick="navFunction(1)" id="current">1</button>
+				<button onclick="navFunction(1)" id="current">1</button> <!-- sends down what page your on of the products to the method or function-->
 				<button onclick="navFunction(2)" id="page">2</button>
 			</div>
 			</div>
@@ -188,17 +188,17 @@
 		<!--cart system-->
 		<div class="images1" id="im">
 			<div class="cart" id="car">
-				<h2>Cart</h2>
-				<h2 class="items-cart">items in cart: <span id="cart"></span>none</h2>
-				<h2>total= €<span id="total">0.00</span></h2>
+				<h2>Cart</h2> <!--cart heading-->
+				<h2 class="items-cart">items in cart: <span id="cart"></span>none</h2> <!--displays chart items i use the span tag to change none uses javascirpt to update-->
+				<h2>total= €<span id="total">0.00</span></h2> <!-- displays price of items , i used span tag to display what price i use javascipt to update the total-->
 			</div>
              <!--payment forum-->
-			<button id="temp" class="pur figtree-font" onclick="purchForm('forumm')">Check Out</button>
-			<div id="forumm" class="checkoutForum" style="display: none;">
+			<button id="temp" class="pur figtree-font" onclick="purchForm()">Check Out</button> <!--button to display checkout forum i use javascript to display and hide it-->
+			<div id="forumm" class="checkoutForum" style="display: none;"> <!--the forum div class using style to hide it-->
 				<form>
 					<label>Name on card</label>
 					<input id="nam" type="text" placeholder="Enter your name">
-					<div class="error figtree-font">
+					<div class="error figtree-font"> <!--error uses javascript to set error-->
 						<p id="nameError" style="color:red;"></p>
 					</div>
 					<label>Enter card number:</label>
@@ -208,7 +208,7 @@
 					</div>
 					<label>Expire date</label>
 					<select id="dats">
-						<option value="">choose a date</option>
+						<option value="">choose a date</option> <!--all the dates options u can select-->
 						<option value="date">1/27</option>
 						<option value="date">1/28</option>
 						<option value="date">1/29</option>
@@ -224,14 +224,8 @@
 					</div>
 					
 				</form>
-				<button class="confirm figtree-font" onclick="purchase()">confirm purchase</button>
-				<button id="clear" class="clear figtree-font" style=" display: none; " onclick="clearCart('')">Clear cart</button>
-				<!--payment forum error-->
-			<!--	<samp class="error">
-					<p id="checkoutError" style="color:red;"></p>
-				</samp>
-
-						-->
+				<button class="confirm figtree-font" onclick="purchase()">confirm purchase</button> <!--purchase confirm button using javascript to vaildate the forum and process the payment-->
+				<button id="clear" class="clear figtree-font" style=" display: none; " onclick="clearCart('')">Clear cart</button> <!--clears the cart and resets the page-->
 
 			</div>
 		</div>
