@@ -1,28 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Contact Us | Spring Power</title>
 
-    <!-- Bootstrap -->
+    <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-	<link rel="stylesheet" href="css/style.css">
-	<script src="js/contact.js"></script>
-	
+
+    <!-- My CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script src="js/contact.js" defer></script>
 </head>
 
 <body class="contact-page">
 
-    <!-- Header and Logo -->
+    <!-- Header -->
     <header class="container-fluid">
         <a href="index.html">
             <img src="images/logo.webp" alt="Spring Power" class="logo">
         </a>
     </header>
 
-    <!-- Navigation -->
+    <!-- Navigation bar -->
     <nav class="navbar navbar-expand-sm sticky-top">
-        <section class="container justify-content-center">
+        <div class="container justify-content-center">
 
             <button class="navbar-toggler" type="button"
                 data-bs-toggle="collapse"
@@ -33,96 +37,122 @@
                 <span class="navbar-toggler-icon"></span>
             </button>
 
-            <section class="collapse navbar-collapse justify-content-center" id="menu">
+            <div class="collapse navbar-collapse justify-content-center" id="menu">
                 <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
-                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
                     </li>
                 </ul>
-            </section>
+            </div>
 
-        </section>
+        </div>
     </nav>
 
-    <!-- Main Content -->
+    <!-- Main content -->
     <main class="container">
 
+        <!-- Page heading -->
         <section class="heading">
             <h1>CONTACT US</h1>
         </section>
 
-        <section class="row">
+        <div class="row">
 
-            <!-- Contact Details and Enquiry Form -->
-            <article class="col-md-6 mb-4">
+            <!-- Contact information and enquiry form -->
+            <div class="col-md-6 mb-4">
                 <section class="box">
 
                     <h2>Get in touch</h2>
 
-                    <section class="details">
+                    <!-- Email -->
+                    <div class="details">
                         <h3>Email Address</h3>
-                        <p><a href="mailto:erhan@bulutsuaritim.com">erhan@bulutsuaritim.com</a></p>
-                    </section>
+                        <p>
+                            <a href="mailto:erhan@bulutsuaritim.com">
+                                erhan@bulutsuaritim.com
+                            </a>
+                        </p>
+                    </div>
 
-                    <section class="details">
+                    <!-- Phone -->
+                    <div class="details">
                         <h3>Contact Number</h3>
-                        <p><a href="tel:+905323558990">+90 532 355 8990</a></p>
-                    </section>
+                        <p>
+                            <a href="tel:+905323558990">
+                                +90 532 355 8990
+                            </a>
+                        </p>
+                    </div>
 
-                    <section class="form">
+                    <!-- Enquiry form -->
+                    <div class="form">
                         <h2>Send an Enquiry</h2>
+
                         <p>Have a question? Send us a message and we will be happy to help.</p>
 
                         <form name="EnquiryForm" onsubmit="return validateForm()">
 
-                            <section class="input-group">
+                            <div class="input-group">
                                 <label for="name">Your Name:</label>
                                 <input type="text" id="name" name="Name"
                                     placeholder="Enter your name" required>
                                 <span id="name-error" class="error"></span>
-                            </section>
+                            </div>
 
-                            <section class="input-group">
+                            <div class="input-group">
                                 <label for="email">Email Address:</label>
                                 <input type="email" id="email" name="Email"
                                     placeholder="Enter your email" required>
-                            </section>
+                            </div>
 
-                            <section class="input-group">
+                            <div class="input-group">
                                 <label for="message">Your Enquiry:</label>
                                 <textarea id="message" name="Message" rows="4"
                                     placeholder="Write your enquiry here..." required></textarea>
-                            </section>
+                            </div>
 
-                            <button type="submit" class="send-button">Send Enquiry</button>
+                            <button type="submit" class="send-button">
+                                Send Enquiry
+                            </button>
 
                         </form>
-                    </section>
+                    </div>
 
                 </section>
-            </article>
+            </div>
 
-            <!-- Location and Map -->
-            <article class="col-md-6 mb-4">
+            <!-- Location and map -->
+            <div class="col-md-6 mb-4">
                 <section class="box">
 
                     <h2>Find Us</h2>
 
                     <p class="address">
                         <strong>Location:</strong>
-                        Kavacık, Orhan Veli Kanık Cd. Bulut Apt No:26, 34810 Beykoz/İstanbul, Türkiye
+                        Kavacık, Orhan Veli Kanık Cd. Bulut Apt No:26,
+                        34810 Beykoz/İstanbul, Türkiye
                     </p>
 
-                    <section class="map">
+                    <!-- Google Maps -->
+                    <div class="map">
                         <iframe
                             loading="lazy"
-                            title="Map"
+                            title="Google Map showing Spring Power location"
                             src="https://www.google.com/maps?q=Kavac%C4%B1k%2C%20Orhan%20Veli%20Kan%C4%B1k%20Cd.%20Bulut%20Apt%20No%3A26%2C%2034810%20Beykoz%2F%C4%B0stanbul%2C%20T%C3%BCrkiye&output=embed">
                         </iframe>
-                    </section>
+                    </div>
 
                     <p class="map-link">
                         <a href="https://www.google.com/maps/search/?api=1&amp;query=Kavac%C4%B1k%2C%20Orhan%20Veli%20Kan%C4%B1k%20Cd.%20Bulut%20Apt%20No%3A26%2C%2034810%20Beykoz%2F%C4%B0stanbul%2C%20T%C3%BCrkiye"
@@ -132,9 +162,9 @@
                     </p>
 
                 </section>
-            </article>
+            </div>
 
-        </section>
+        </div>
     </main>
 
     <!-- Footer -->
@@ -142,6 +172,7 @@
         <p>© 2026 Ben Berhan Jacqueline Ahnaf</p>
     </footer>
 
+    <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
